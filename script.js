@@ -198,6 +198,7 @@ function toggleMute() {
 
 const photos = [
   'pictures/04e40b4c-cb1d-4bcc-abe3-ca3347c235bb.jpg',
+  'pictures/2.jpg',
   'pictures/44291565_2265967660111712_2367202020105912320_n.jpg',
   'pictures/0506707f-5d3c-4db1-9ca5-a6d23a956366.jpg',
   'pictures/12436c06-fae8-44c8-bb77-a1092110155d.jpg',
@@ -217,6 +218,7 @@ const photos = [
   'pictures/ab577ef7-2516-4ff5-89f0-259637a0274e.jpg',
   'pictures/b34c3b99-382b-4d9e-a3ff-cae00c5e256b.jpg',
   'pictures/bcc7039c-eed3-45f3-bb00-f6bbea4eded6.jpg',
+  'pictures/1.jpg',
   'pictures/bdb0751b-3542-4852-bbae-bc014455b214.jpg',
   'pictures/c0d8067d-1d24-48a0-996d-42cbd55b0fdd.jpg',
   'pictures/c487fd1a-5df4-4c29-bd65-744d19efa7c7.jpg',
@@ -228,7 +230,18 @@ const photos = [
   'pictures/fa499a8d-b17c-4981-a720-0f5734fac4c1.jpg',
   'pictures/fc11e3f5-ddd8-4bd5-8f3e-ae472e90252a.jpg',
   'pictures/fdbe75c6-a1d0-46b2-8872-9ffa7cac7372.jpg',
- 
+    'pictures/4.jpg',
+    'pictures/5.jpg',
+    'pictures/6.jpg',
+    'pictures/7.jpg',
+    'pictures/8.jpg',
+    'pictures/9.jpg',
+    'pictures/10.jpg',
+    'pictures/11.jpg',
+    'pictures/12.jpg',
+    'pictures/13.jpg',
+    'pictures/14.jpg',
+    'pictures/15.jpg',
 ];
 let cur = 0;
 let playing = false;
